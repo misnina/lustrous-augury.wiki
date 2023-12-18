@@ -1,0 +1,9 @@
+# Welcome to the Lustrous Augury Wiki!
+
+Lustrous Augury is a open source world that people are free to write & create stories in. This wiki will reflect changes accepted by the larger community. First and foremost, it will explain the general rules of the world, while eventually summarizing what is accepted as significant events happening in the world.
+
+## World Introduction
+
+Everything in this world contains a raw magical energy called Mana. Mana is made, distributed, absorbed, flows, and cycles when things grow and die. By itself, Mana can only activate natural abilities of certain magical plants or items. However, paired with a Crystal, Mana can be used to perform Magic. A Crystal is a stone that can hold larger amounts of Mana, and more importantly, be used to create a physical reaction in the world. This only happens when a Soul imagines a shape for the Magic. All humans possess the ability to create magic, but it takes training and Soul Attunement to both the Crystal and the shape of the Magic, called Spells.
+
+100 years ago, a great crystalline meteor hit the world. Besides the destruction, later on babies began to be born with strange discoloration under a part of their skin. As the children reached puberty, the liquid emerged from the skin and hardened into a Crystal. This person has their very own Crystal embedded into them, and find a much easier time creating magic. These people are called the Lucent. The reason that the Lucent's ability to use magic is greater is because their Soul is seeped in the Mana inside the Crystal. Their Soul is contained within the Crystal, unlike normal Souls that incorporeal and unobtainable. This is obviously a great detriment and can have unfortunate consequences. Removing a Crystal with a Soul is called Ego Manipulation. While the dealings of Ego Manipulation are illegal under current rulers, there is undoubtedly a dark network on information detailing the ramifications and uses of it.

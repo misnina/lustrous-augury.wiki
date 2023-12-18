@@ -10,7 +10,7 @@
 
 # Lucent
 
-**Lucent:** People born with the makings of a Crystal inside of them, that also contains their Soul.
+**Lucent:** People born with the makings of a Crystal inside of them, that also contains their Soul. They are more skilled with using Mana in Magic than normal people due to the fact that there is a direct link between their Soul & Crystal used to cast the Magic.
 
 **Vessel:** A container for a Soul. There is no explored evidence of what makes a Vessel and how the Soul attaches itself.
 

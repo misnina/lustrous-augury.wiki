@@ -8,8 +8,21 @@
 
 **Spell:** The expression of what you want to do with Magic. A Spell is the shape or image in the mind of a Soul, given form. It can help to say or do certain actions while thinking about this image clearly to cast a more effective spell.
 
+# Lucent
+
 **Lucent:** People born with the makings of a Crystal inside of them, that also contains their Soul.
 
+**Vessel:** A container for a Soul. There is no explored evidence of what makes a Vessel and how the Soul attaches itself.
+
+**Torpid:** Pre or post inert liquidized Crystal with no Soul attached. It can either be from a fetus before a Soul has attached, or can be the leftovers of a death of a Lucent. It has no known uses, and is often kept as a memento of the Soul it once contained.
+
+**Callow:** Torpid that has a Soul Attached to in and is contained inside of a Vessel.
+
+**Nested Crystal:** The Crystal that forms from the Callow. This Crystal contains a Soul in the Crystal that can not leave without Vessel Death.
+
+**Ego Crystal:** A Nested Crystal that has been removed from the Vessel without killing it. It contains the Soul still, and it can never escape.
+
+**Ego Manipulation:** Any type of work, experimental or otherwise, having to do with altering, manipulating, damaging, or removing a Crystal or any substance it may take in the [Life Cycle Of A Lucent](https://github.com/misnina/lustrous-augury/wiki/What-Is-Known-About-Lucent#life-cycle-of-a-lucent) is called Ego Manipulation and is strictly forbidden by the First Kingdom.
 
 # Magic
 
@@ -36,17 +49,3 @@
 
 
 **Example:** A skilled magician takes a crystal with a medium hold, quick refresh, and small output and cast a light spell on it over and over and over again. He can then sell it to a commoner who is barely in touch with magic, but because the Combo Attunement is so strong they can use it as a light for a small amount of Mana and it will hold on for awhile.
-
-# Lucent
-
-**Lucent:** People born with the makings of a Crystal inside of them, that also contains their Soul.
-
-**Vessel:** A container for a Soul. There is no explored evidence of what makes a Vessel and how the Soul attaches itself.
-
-**Torpid:** Pre or post inert liquidized Crystal with no Soul attached. It can either be from a fetus before a Soul has attached, or can be the leftovers of a death of a Lucent. It has no known uses, and is often kept as a memento of the Soul it once contained.
-
-**Callow:** Torpid that has a Soul Attached to in and is contained inside of a Vessel.
-
-**Nested Crystal:** The Crystal that forms from the Callow. This Crystal contains a Soul in the Crystal that can not leave without Vessel Death.
-
-**Ego Crystal:** A Nested Crystal that has been removed from the Vessel without killing it. It contains the Soul still, and it can never escape.

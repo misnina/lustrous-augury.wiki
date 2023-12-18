@@ -1,4 +1,5 @@
-### **If you would like to run some kind of campaign or group play within this world, it may be best to keep these things a secret to those who wish to experience a story told by someone else.**
+# Warning
+**If you would like to run some kind of campaign or group play within this world, it may be best to keep these things a secret to those who wish to experience a story told by someone else.**
 
 # The Royal Family
 

@@ -43,9 +43,9 @@
 ## Multipliers
 **Crystal Attunement:** How often this Crystal has been used with a Soul.
 
-**Spell Attunement:** Your person Knowledge and Experience of the Spell.
+**Spell Attunement:** Your personal Knowledge and Experience of the Spell.
 
 **Combo Attunement:** A Crystal can become easier to use with a certain Spell regardless of Soul relationship.
 
 
-**Example:** A skilled magician takes a crystal with a medium hold, quick refresh, and small output and cast a light spell on it over and over and over again. He can then sell it to a commoner who is barely in touch with magic, but because the Combo Attunement is so strong they can use it as a light for a small amount of Mana and it will hold on for awhile.
+**Example:** A skilled magician takes a crystal with a medium hold, quick refresh, and small output and cast a light spell on it over and over and over again. He can then sell it to a commoner who is barely in touch with magic, but because the Combo Attunement is so strong they can use it as a light for a small amount of Mana and it will last most of the night, and be able to refresh it's Mana naturally through the daytime.

@@ -1,0 +1,5 @@
+# Setting
+The world in which Lustrous Augury takes place is a work of mostly medieval times with enhanced magical technology. Magical technology requires natural forces of Mana and as of current age the Crystals used to generate any machinery must manually be replenished. Think Queens, Kingdoms, Knights, Swords, and Bows, witch a large amount of Crystal Accessories. Magic has existed since the beginning of time, but it is still early in this world's time. It wasn't until a meteor hit 100 years ago that there was more recorded history to combat the civilizations lost.
+
+# History
+The first recorded Lucent child eventually used her magic might to become Queen of the first Kingdom to rise from the chaos of the meteor. Being Lucent is not a heritable trait for what seems to be everyone, yet the direct biological line from the Queen have all been Lucent. The Queen defined and outlawed Ego Manipulation, to stop the possible abuse. However, rumors of the Royal Family doing their own experiments and keeping others from learning their secrets run rampant.
